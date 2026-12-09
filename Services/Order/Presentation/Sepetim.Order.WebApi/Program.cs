@@ -1,10 +1,17 @@
+using Microsoft.EntityFrameworkCore;
 using Sepetim.Order.Application.Features.CQRS.Handlers.AddressHandlers;
 using Sepetim.Order.Application.Features.CQRS.Handlers.OrderDetailHandlers;
 using Sepetim.Order.Application.Interfaces;
 using Sepetim.Order.Application.Services;
+using Sepetim.Order.Persistence.Context;
 using Sepetim.Order.Persistence.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
+
+
+builder.Services.AddDbContext<OrderContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
 
 builder.Services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
 builder.Services.AddApplicationServices();

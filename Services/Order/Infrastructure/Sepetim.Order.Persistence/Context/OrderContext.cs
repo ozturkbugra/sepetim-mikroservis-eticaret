@@ -5,9 +5,8 @@ namespace Sepetim.Order.Persistence.Context
 {
     public class OrderContext : DbContext
     {
-        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        public OrderContext(DbContextOptions<OrderContext> options) : base(options)
         {
-            optionsBuilder.UseSqlServer("Server=....; initial catalog=SepetimOrderDB; integrated security=true;");
         }
 
         public DbSet<Address> Addresses { get; set; }
