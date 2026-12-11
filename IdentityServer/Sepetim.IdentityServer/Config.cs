@@ -14,7 +14,8 @@ namespace Sepetim.IdentityServer
         {
             new ApiResource("ResourceCatalog"){Scopes = { "CatalogFullPermission", "CatalogReadPermission"}},
             new ApiResource("ResourceDiscount"){Scopes = { "DiscountFullPermission"}},
-            new ApiResource("ResourceOrder"){Scopes = { "OrderFullPermission"}}
+            new ApiResource("ResourceOrder"){Scopes = { "OrderFullPermission"}},
+            new ApiResource(IdentityServerConstants.LocalApi.ScopeName)
 
         };
 
@@ -30,7 +31,8 @@ namespace Sepetim.IdentityServer
             new ApiScope("CatalogFullPermission", "Full authority for catalog operations"),
             new ApiScope("CatalogReadPermission", "Read authority for catalog operations"),
             new ApiScope("DiscountFullPermission", "Full authority for discount operations"),
-            new ApiScope("OrderFullPermission", "Full authority for order operations")
+            new ApiScope("OrderFullPermission", "Full authority for order operations"),
+            new ApiScope(IdentityServerConstants.LocalApi.ScopeName)
         };
 
         public static IEnumerable<Client> Clients => new Client[]
@@ -42,7 +44,7 @@ namespace Sepetim.IdentityServer
                 ClientName = "Sepetim Visitor User",
                 ClientSecrets = { new Secret("sepetimsecret".Sha256()) },
                 AllowedGrantTypes = GrantTypes.ClientCredentials,
-                AllowedScopes = { "CatalogReadPermission"}
+                AllowedScopes = { "DiscountFullPermission" }
             },
 
             // Manager
