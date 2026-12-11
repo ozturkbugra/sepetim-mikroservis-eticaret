@@ -15,13 +15,13 @@ internal class Program
 
         // Add services to the container.
 
-        //builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
-        //    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =>
-        //    {
-        //        options.Authority = builder.Configuration["IdentityServerURL"];
-        //        options.Audience = "ResourceCatalog";
-        //        options.RequireHttpsMetadata = false;
-        //    });
+        builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+            .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =>
+            {
+                options.Authority = builder.Configuration["IdentityServerURL"];
+                options.Audience = "ResourceCargo";
+                options.RequireHttpsMetadata = false;
+            });
 
 
         builder.Services.AddDbContext<CargoContext>(options =>

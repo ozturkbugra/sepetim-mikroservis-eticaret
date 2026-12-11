@@ -1,10 +1,12 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Sepetim.Business.Abstract;
 using Sepetim.Dto.Dtos.CargoCustomerDtos;
 using Sepetim.Entity.Concrete;
 
 namespace Sepetim.WebAPI.Controllers
 {
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class CargoCustomerController : ControllerBase
