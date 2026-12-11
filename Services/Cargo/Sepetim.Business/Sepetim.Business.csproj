@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Sepetim.DataAccess\Sepetim.DataAccess.csproj" />
+    <ProjectReference Include="..\Sepetim.Dto\Sepetim.Dto.csproj" />
+  </ItemGroup>
+
 </Project>
