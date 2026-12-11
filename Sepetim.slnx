@@ -6,6 +6,13 @@
     <File Path="PortNumbers.txt" />
   </Folder>
   <Folder Name="/Services/" />
+  <Folder Name="/Services/Cargo/">
+    <Project Path="Services/Cargo/Sepetim.Business/Sepetim.Business.csproj" Id="13bb6c55-d2d6-48d2-87f9-f75386ddb9a9" />
+    <Project Path="Services/Cargo/Sepetim.DataAccess/Sepetim.DataAccess.csproj" Id="2ca63011-f191-4c48-8e77-b280b9e5056b" />
+    <Project Path="Services/Cargo/Sepetim.Dto/Sepetim.Dto.csproj" Id="d602b337-452a-4049-8a6b-eaab2e514d3f" />
+    <Project Path="Services/Cargo/Sepetim.Entity/Sepetim.Entity.csproj" Id="5d12de3a-9440-467b-94b9-7c70d6b7341c" />
+    <Project Path="Services/Cargo/Sepetim.WebAPI/Sepetim.WebAPI.csproj" Id="4f0a5cbe-9798-4b64-83ad-9e3d6d5f554d" />
+  </Folder>
   <Folder Name="/Services/Catalog/">
     <Project Path="Services/Catalog/Sepetim.Catalog/Sepetim.Catalog.csproj" />
   </Folder>
