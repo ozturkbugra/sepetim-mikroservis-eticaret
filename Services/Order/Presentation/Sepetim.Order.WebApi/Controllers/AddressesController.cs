@@ -1,10 +1,12 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Sepetim.Order.Application.Features.CQRS.Commands.AddressCommands;
 using Sepetim.Order.Application.Features.CQRS.Handlers.AddressHandlers;
 using Sepetim.Order.Application.Features.CQRS.Queries.AddressQueries;
 
 namespace Sepetim.Order.WebApi.Controllers
 {
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class AddressesController : ControllerBase
