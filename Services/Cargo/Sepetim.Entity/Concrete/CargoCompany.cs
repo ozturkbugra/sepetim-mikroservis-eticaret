@@ -3,6 +3,6 @@
     public class CargoCompany
     {
         public int CargoCompanyID { get; set; }
-        public int CargoCompanyName { get; set; }
+        public string CargoCompanyName { get; set; }
     }
 }

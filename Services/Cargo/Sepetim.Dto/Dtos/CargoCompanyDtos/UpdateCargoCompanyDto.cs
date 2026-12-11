@@ -3,6 +3,6 @@
     public class UpdateCargoCompanyDto
     {
         public int CargoCompanyID { get; set; }
-        public int CargoCompanyName { get; set; }
+        public string CargoCompanyName { get; set; }
     }
 }

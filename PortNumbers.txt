@@ -1,6 +1,7 @@
 Catalog -> 7001
 Discount -> 7002
 Order -> 7003
+Cargo -> 7004
 IdentityServer -> 5001
 
 
