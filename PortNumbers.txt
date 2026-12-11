@@ -1,0 +1,3 @@
+Catalog -> 7001
+Discount -> 7002
+IdentityServer -> 5001

@@ -2,6 +2,9 @@
   <Folder Name="/IdentityServer/">
     <Project Path="IdentityServer/Sepetim.IdentityServer/Sepetim.IdentityServer.csproj" />
   </Folder>
+  <Folder Name="/Notes/">
+    <File Path="PortNumbers.txt" />
+  </Folder>
   <Folder Name="/Services/" />
   <Folder Name="/Services/Catalog/">
     <Project Path="Services/Catalog/Sepetim.Catalog/Sepetim.Catalog.csproj" />
