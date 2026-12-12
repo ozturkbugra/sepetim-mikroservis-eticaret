@@ -1,0 +1,6 @@
+@Sepetim.Basket_HostAddress = http://localhost:5001
+
+GET {{Sepetim.Basket_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
