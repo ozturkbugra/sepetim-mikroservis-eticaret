@@ -58,7 +58,7 @@ namespace Sepetim.IdentityServer
                 ClientId = "SepetimManagerID",
                 ClientName = "Sepetim Manager User",
                 ClientSecrets = { new Secret("sepetimsecret".Sha256()) },
-                AllowedGrantTypes = GrantTypes.ClientCredentials,
+                AllowedGrantTypes = GrantTypes.ResourceOwnerPassword,
                 AllowedScopes = { "CatalogFullPermission"}
             },
 
@@ -68,7 +68,7 @@ namespace Sepetim.IdentityServer
                 ClientId = "SepetimAdminID",
                 ClientName = "Sepetim Admin User",
                 ClientSecrets = { new Secret("sepetimsecret".Sha256()) },
-                AllowedGrantTypes = GrantTypes.ClientCredentials,
+                AllowedGrantTypes = GrantTypes.ResourceOwnerPassword,
                 AllowedScopes = { "CatalogFullPermission" , "DiscountFullPermission", "OrderFullPermission", "CargoFullPermission", "BasketFullPermission",
                 IdentityServerConstants.LocalApi.ScopeName,
                 IdentityServerConstants.StandardScopes.Email,
