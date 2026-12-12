@@ -9,11 +9,10 @@ namespace Sepetim.Basket.Settings
 
         private ConnectionMultiplexer _connectionMultiplexer;
 
-        public RedisService(string host, int port, ConnectionMultiplexer connectionMultiplexer)
+        public RedisService(string host, int port)
         {
             _host = host;
             _port = port;
-            _connectionMultiplexer = connectionMultiplexer;
         }
 
         public void Connect() => _connectionMultiplexer = ConnectionMultiplexer.Connect($"{_host}:{_port}");
