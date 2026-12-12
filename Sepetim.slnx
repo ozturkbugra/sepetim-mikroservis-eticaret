@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Frontends/">
+    <Project Path="Frontends/Sepetim.WebUI/Sepetim.WebUI.csproj" Id="64bd7052-ed99-4a27-a900-2d5539006fb3" />
+  </Folder>
   <Folder Name="/IdentityServer/">
     <Project Path="IdentityServer/Sepetim.IdentityServer/Sepetim.IdentityServer.csproj" />
   </Folder>
