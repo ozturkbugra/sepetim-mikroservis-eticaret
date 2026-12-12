@@ -21,6 +21,7 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
         options.Authority = builder.Configuration["IdentityServerURL"];
         options.Audience = "ResourceBasket";
         options.RequireHttpsMetadata = false;
+        options.MapInboundClaims = false; // "sub" claim'ini korumak için
     });
 
 builder.Services.AddHttpContextAccessor();
@@ -54,7 +55,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
